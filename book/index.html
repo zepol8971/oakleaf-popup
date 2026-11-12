@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Call | Florida Pop-Up LLC</title>
+  <meta name="description" content="Book a phone call with Florida Pop-Up LLC to plan movie nights, DJ entertainment, and pop-up events for your CDD, HOA or community in Northeast Florida." />
+  <link rel="canonical" href="https://oakleafpopup.com/book/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <style>:root{--bk-title:var(--text-main);--bk-muted:var(--text-muted);--bk-accent:var(--primary);--bk-accent-dark:var(--primary-hover);--bk-soft:#fff;--bk-border:rgba(28,25,23,.14);--bk-r:var(--radius-lg);--bk-icbg:#faf7f2;--bk-icfg:#e8743b;--bk-head:'Outfit',sans-serif}
+
+    :root {
+      --primary: #0f766e;
+      --primary-hover: #0b5f59;
+      --accent: #06b6d4;
+      --accent-glow: rgba(232, 116, 59, 0.35);
+      --bg: #faf7f2;
+      --card-bg: rgba(255, 255, 255, 0.75);
+      --card-border: rgba(28, 25, 23, 0.08);
+      --text-main: #1c1917;
+      --text-muted: #6b645c;
+      --gradient-brand: linear-gradient(135deg, #0f766e 0%, #14917f 60%, #e8743b 150%);
+      --gradient-card: linear-gradient(180deg, #ffffff 0%, #fdfaf5 100%);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image: radial-gradient(circle at 10% 0%, rgba(232,116,59,0.10) 0%, transparent 40%), radial-gradient(circle at 90% 20%, rgba(15,118,110,0.09) 0%, transparent 45%);
+      background-attachment: fixed;
+    }
+
+    h1, h2, h3, h4, .brand-logo {
+      font-family: 'Outfit', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(16px);
+      background: rgba(250, 247, 242, 0.85);
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.45rem;
+    }
+
+    .logo-badge {
+      background: var(--gradient-brand);
+      color: white;
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-md);
+      font-weight: 900;
+      box-shadow: 0 0 20px rgba(15, 118, 110, 0.4);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
+
+    .nav-btn {
+      background: var(--gradient-brand);
+      color: white;
+      padding: 10px 22px;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 14px rgba(15, 118, 110, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(15, 118, 110, 0.5);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 90px 0 60px;
+      text-align: center;
+      position: relative;
+    }
+
+    .tag-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background: rgba(15, 118, 110, 0.15);
+      border: 1px solid rgba(15, 118, 110, 0.3);
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #0f766e;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5.5vw, 4.2rem);
+      line-height: 1.1;
+      font-weight: 900;
+      margin-bottom: 24px;
+    }
+
+    .gradient-text {
+      background: var(--gradient-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      max-width: 720px;
+      margin: 0 auto 36px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .btn-secondary {
+      background: rgba(28, 25, 23, 0.06);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
+      padding: 14px 28px;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(28, 25, 23, 0.1);
+      border-color: rgba(28, 25, 23, 0.2);
+    }
+
+    .btn-primary-lg {
+      background: var(--gradient-brand);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 1rem;
+      box-shadow: 0 8px 24px rgba(15, 118, 110, 0.45);
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-primary-lg:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(15, 118, 110, 0.6);
+    }
+
+    /* Trust / Client Bar */
+    .trust-bar {
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.6);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      backdrop-filter: blur(12px);
+      margin-bottom: 80px;
+      text-align: center;
+    }
+
+    .trust-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .trust-logos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .trust-item {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #44403c;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .trust-dot {
+      width: 8px;
+      height: 8px;
+      background: #10b981;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #10b981;
+    }
+
+    /* Services Section */
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-header h2 {
+      font-size: 2.6rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 24px;
+      margin-bottom: 90px;
+    }
+
+    .service-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      backdrop-filter: blur(12px);
+      transition: transform 0.3s, border-color 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(15, 118, 110, 0.4);
+    }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: var(--radius-md);
+      background: rgba(15, 118, 110, 0.15);
+      border: 1px solid rgba(15, 118, 110, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      color: #0f766e;
+    }
+
+    .service-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Pricing Section */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-bottom: 100px;
+    }
+
+    .pricing-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 40px 32px;
+      backdrop-filter: blur(14px);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .pricing-card.featured {
+      border: 2px solid var(--primary);
+      background: linear-gradient(180deg, rgba(15, 118, 110, 0.12) 0%, rgba(255, 255, 255, 0.85) 100%);
+      box-shadow: 0 0 35px rgba(15, 118, 110, 0.25);
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gradient-brand);
+      color: white;
+      padding: 4px 18px;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.4);
+    }
+
+    .pricing-head h3 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .pricing-head p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+
+    .price-value {
+      font-size: 2.8rem;
+      font-weight: 900;
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .price-period {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .features-list {
+      list-style: none;
+      margin-bottom: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .features-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: #292524;
+    }
+
+    .check-icon {
+      color: #10b981;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+
+    /* Calculator & Booking Form */
+    .booking-section {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      backdrop-filter: blur(16px);
+      margin-bottom: 100px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    @media (max-width: 860px) {
+      .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .booking-section {
+        padding: 28px 20px;
+      }
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+      color: #292524;
+    }
+
+    .form-control {
+      width: 100%;
+      background: rgba(250, 247, 242, 0.8);
+      border: 1px solid rgba(28, 25, 23, 0.12);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-family: inherit;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.25);
+    }
+
+    select.form-control option {
+      background: #ffffff;
+      color: #1c1917;
+    }
+
+    .estimate-box {
+      background: linear-gradient(135deg, rgba(15, 118, 110, 0.12) 0%, rgba(232, 116, 59, 0.08) 100%);
+      border: 1px solid rgba(15, 118, 110, 0.3);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    .estimate-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .estimate-amount {
+      font-size: 2.6rem;
+      font-weight: 900;
+      color: #0f766e;
+      font-family: 'Outfit', sans-serif;
+      margin: 8px 0;
+    }
+
+    .instant-text-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #25D366;
+      color: #052e16;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-weight: 800;
+      margin-top: 14px;
+      transition: opacity 0.2s;
+    }
+
+    .instant-text-btn:hover {
+      opacity: 0.9;
+    }
+
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 90px;
+    }
+
+    @media (max-width: 768px) {
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .faq-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .faq-card h4 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      color: #1c1917;
+    }
+
+    .faq-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--card-border);
+      padding: 60px 0 36px;
+      background: rgba(6, 9, 15, 0.9);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+
+    @media (max-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    .footer-brand h4 {
+      font-size: 1.3rem;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .footer-links h5 {
+      color: white;
+      font-size: 1rem;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(28, 25, 23, 0.05);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    /* Four doors */
+    .doors-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-bottom:40px; }
+    .door-card { background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-md); padding:20px 16px; display:flex; flex-direction:column; align-items:center; gap:4px; transition:transform .25s,border-color .25s; }
+    .door-card:hover { transform:translateY(-4px); border-color:rgba(15, 118, 110,.5); }
+    .door-card span { font-size:1.9rem; }
+    .door-card small { color:var(--text-muted); }
+
+    /* Vendors */
+    .tier-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; margin-bottom:24px; }
+    .tier-card { background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-lg); padding:32px 28px; }
+    .tier-card h3 { font-size:1.35rem; margin-bottom:6px; }
+    .tier-card .tier-sub { color:var(--text-muted); font-size:.92rem; margin-bottom:18px; }
+    .soon-pill { display:inline-block; font-size:.72rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:#0f766e; border:1px solid rgba(56,189,248,.4); border-radius:9999px; padding:3px 12px; margin-bottom:14px; }
+    .waitlist { background:rgba(255, 255, 255, .85); border:1px solid var(--card-border); border-radius:var(--radius-lg); padding:36px; margin:0 auto 100px; max-width:760px; }
+    .waitlist .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    @media (max-width:640px){ .waitlist .row{grid-template-columns:1fr;} .waitlist{padding:24px 18px;} }
+
+    /* Marketplace mall */
+    .shop-filters { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:28px; }
+    .shop-filters button { border:1px solid var(--card-border); background:var(--card-bg); color:var(--text-main); border-radius:999px; padding:8px 16px; font-weight:600; cursor:pointer; font:inherit; }
+    .shop-filters button.on { background:var(--primary); border-color:var(--primary); color:#fff; }
+    .shop-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:20px; }
+    .shop-card { background:var(--gradient-card); border:1px solid var(--card-border); border-radius:var(--radius-md); overflow:hidden; display:flex; flex-direction:column; transition:transform .25s,border-color .25s; }
+    .shop-card:hover { transform:translateY(-4px); border-color:rgba(15, 118, 110,.5); }
+    .shop-card img { width:100%; aspect-ratio:1/1; object-fit:cover; background:#fff; }
+    .shop-card .info { padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1; }
+    .shop-card .cat { color:var(--text-muted); font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; }
+    .shop-card h3 { font-size:1rem; line-height:1.3; }
+    .shop-card .price { color:var(--primary); font-weight:800; font-size:1.15rem; margin-top:auto; }
+    .shop-card .buy { display:block; text-align:center; background:var(--primary); color:#fff; border-radius:var(--radius-sm); padding:10px; font-weight:700; }
+    .shop-card .buy:hover { background:var(--primary-hover); }
+    @media (max-width:520px) {
+      .shop-grid { grid-template-columns:repeat(2,1fr); gap:12px; }
+      .shop-card .info { padding:10px 10px 12px; }
+      .shop-card h3 { font-size:.85rem; }
+      .shop-card .buy { padding:8px; font-size:.85rem; }
+    }
+    .shop-note { text-align:center; color:var(--text-muted); font-size:.85rem; margin:24px auto 100px; max-width:720px; }
+    .mall { background:linear-gradient(180deg,rgba(28, 25, 23, .04),rgba(28, 25, 23, .01)); border:1px solid var(--card-border); border-radius:var(--radius-lg); padding:36px 28px 28px; margin-bottom:100px; }
+    .mall-label { text-align:center; color:var(--text-muted); font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; font-weight:700; margin-bottom:22px; }
+    .mall-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:18px; }
+    .shopfront { cursor:pointer; background:none; border:none; color:inherit; font-family:inherit; text-align:center; padding:0; }
+    .awning { height:34px; border-radius:10px 10px 0 0; background:repeating-linear-gradient(90deg,var(--c1) 0 22px,#fffdf8 22px 44px); box-shadow:0 6px 10px rgba(0,0,0,.35); }
+    .shop-body { background:rgba(250, 247, 242, .9); border:1px solid var(--card-border); border-top:none; border-radius:0 0 10px 10px; padding:18px 12px 16px; transition:border-color .25s, transform .25s; }
+    .shopfront:hover .shop-body { border-color:rgba(56,189,248,.6); transform:translateY(-3px); }
+    .shop-door { width:54px; height:70px; margin:0 auto 12px; border:2px solid #a8a29e; border-radius:6px 6px 0 0; background:linear-gradient(135deg,rgba(56,189,248,.18),rgba(15, 118, 110,.18)); }
+    .shop-body strong { display:block; font-family:'Outfit',sans-serif; }
+    .shop-body small { color:var(--text-muted); }
+
+    .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.7); backdrop-filter:blur(6px); z-index:200; display:none; align-items:center; justify-content:center; padding:20px; }
+    .modal-bg.open { display:flex; }
+    .shop-modal { width:100%; max-width:760px; max-height:90vh; overflow:auto; background:#ffffff; border:1px solid var(--card-border); border-radius:var(--radius-lg); position:relative; }
+    .doors-open { height:90px; display:flex; overflow:hidden; border-radius:var(--radius-lg) var(--radius-lg) 0 0; }
+    .doors-open i { flex:1; background:linear-gradient(135deg,#e7e5e4,#d6d3d1); border-right:2px solid #faf7f2; transition:transform .9s ease; }
+    .shop-modal.opened .doors-open i:first-child { transform:translateX(-100%); }
+    .shop-modal.opened .doors-open i:last-child { transform:translateX(100%); }
+    .shop-inner { padding:24px 28px 30px; }
+    .rack { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:16px; padding:18px; border-radius:var(--radius-md); background:repeating-linear-gradient(180deg,transparent 0 168px,rgba(148,163,184,.25) 168px 172px); }
+    .item { background:rgba(255, 255, 255, .9); border:1px solid var(--card-border); border-radius:var(--radius-md); padding:14px; text-align:left; cursor:pointer; color:inherit; font-family:inherit; }
+    .item:hover { border-color:rgba(56,189,248,.6); }
+    .item .pic { height:80px; border-radius:8px; margin-bottom:10px; display:flex; align-items:center; justify-content:center; font-size:2rem; background:rgba(15, 118, 110,.15); }
+    .item b { display:block; font-size:.92rem; } .item span { color:#0f766e; font-weight:800; }
+    .item-detail { margin-top:18px; padding:18px; border:1px solid var(--card-border); border-radius:var(--radius-md); display:none; }
+    .item-detail.open { display:block; }
+    .close-x { position:absolute; top:10px; right:14px; z-index:3; background:rgba(0,0,0,.5); color:white; border:none; width:34px; height:34px; border-radius:50%; font-size:1.1rem; cursor:pointer; }
+  
+    .service-card, .pricing-card, .tier-card, .faq-card, .door-card, .trust-bar, .booking-section, .waitlist, .mall {
+      box-shadow: 0 1px 2px rgba(28,25,23,.04), 0 10px 30px rgba(28,25,23,.06);
+    }
+    .pricing-card.featured { box-shadow: 0 12px 40px rgba(15,118,110,.18); background: linear-gradient(180deg, #ecfdf9 0%, #ffffff 100%); }
+    .nav-btn, .btn-primary-lg { box-shadow: 0 8px 22px rgba(15,118,110,.28); }
+    .logo-container > div:last-child, .nav-btn { white-space: nowrap; }
+    @media (max-width: 1060px) { .nav-links { display: none; } }
+    @media (max-width: 480px) { .logo-container { font-size: 1.1rem; } .nav-btn { padding: 9px 14px; font-size: .8rem; } }
+    .notice { background:#fff7ed; border:1px solid #fed7aa; color:#7c2d12; border-radius:var(--radius-md); padding:12px 16px; font-size:.92rem; margin-bottom:22px; }
+    .notice.warn { background:#fef2f2; border-color:#fecaca; color:#7f1d1d; margin:-6px 0 18px; }
+    .check-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px 14px; }
+    .check-grid label, label.consent { display:flex; align-items:center; gap:8px; font-weight:500; font-size:.92rem; cursor:pointer; margin:0; }
+    label.consent { align-items:flex-start; }
+    .form-status { margin-top:12px; font-weight:600; font-size:.95rem; }
+    .form-status.ok { color:#0f766e; } .form-status.err { color:#b91c1c; }
+    @media (max-width:520px){ .check-grid{grid-template-columns:1fr;} }
+    .rentals-grid { margin-bottom:30px !important; }
+    .rental { padding:0 0 24px; overflow:hidden; }
+    .rental h3, .rental p { padding:0 24px; }
+    .rental-photo { width:100%; height:200px; object-fit:cover; display:block; margin-bottom:18px; background:#ece6da; }
+    .rental-photo.placeholder { display:flex; align-items:center; justify-content:center; font-size:4rem; }
+    .doc-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px 14px; }
+    .doc-l { font-size:.82rem !important; font-weight:600; margin-bottom:4px !important; }
+    @media (max-width:640px){ .doc-grid{grid-template-columns:1fr;} }
+    footer { background: #1c1917; color: #d6d3d1; }
+    footer .footer-links li, footer p { color: #d6d3d1; }
+    footer a[href^="tel"], footer a[href^="mailto"] { color: #5eead4 !important; }
+    .footer-bottom { border-top-color: rgba(255,255,255,.12); }
+    .instant-text-btn { color: #052e16; }
+    .modal-bg { background: rgba(28,25,23,.55); }
+    .shop-modal { box-shadow: 0 30px 80px rgba(28,25,23,.35); }
+    .shop-body { background: #fff; }
+    .tag-badge { color: #0b5f59; }
+  
+    /* Flyer-style line icons (inline SVG sprite) */
+    .ico { width:1.2em; height:1.2em; fill:none; stroke:#e8743b; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; vertical-align:-.22em; flex-shrink:0; }
+    .ico-badge { display:inline-flex; align-items:center; justify-content:center; width:56px; height:56px; border-radius:50%; border:2px solid #e8743b; background:#faf7f2; margin-bottom:6px; }
+    .ico-badge .ico { width:28px; height:28px; vertical-align:0; }
+    .logo-badge { border-radius:50%; background:#faf7f2; border:2px solid #e8743b; box-shadow:none; }
+    .logo-badge .ico { width:26px; height:26px; vertical-align:0; }
+    .service-icon { border-radius:50%; background:#faf7f2; border:2px solid #e8743b; }
+    .service-icon .ico { width:28px; height:28px; vertical-align:0; }
+    .rental-photo.placeholder .ico { width:84px; height:84px; vertical-align:0; stroke-width:1.6; }
+    .item .pic .ico { width:38px; height:38px; vertical-align:0; }
+    .check-icon { display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; border-radius:50%; border:1.5px solid #e8743b; background:#faf7f2; vertical-align:middle; }
+    .check-icon .ico { width:12px; height:12px; stroke-width:3; vertical-align:0; }
+    .close-x { display:flex; align-items:center; justify-content:center; padding:0; }
+    .close-x .ico { width:16px; height:16px; stroke:#fff; vertical-align:0; }
+    .btn-primary-lg .ico, .nav-btn .ico { stroke:#faf7f2; }
+    .instant-text-btn .ico { stroke:#052e16; }
+    .tag-badge .ico { width:1.1em; height:1.1em; }
+
+    .logo-container{color:inherit}
+
+/* ---- booking page ---- */
+.book{padding:48px 0 72px}
+.bk-wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.bk-h1{font-family:var(--bk-head);font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0 0 10px;color:var(--bk-title);text-align:left}
+.bk-lead{color:var(--bk-muted);font-size:18px;margin:0 0 28px}
+.book h2{font-family:var(--bk-head);font-size:24px;margin:0 0 16px;color:var(--bk-title);outline:none}
+.book h3{font-size:18px;margin:24px 0 4px;color:var(--bk-title)}
+.book .notice{background:var(--bk-soft);border:2px solid var(--bk-accent);border-radius:var(--bk-r);padding:22px;font-size:17px}
+.book .notice p{margin:8px 0 0}
+.book a{color:var(--bk-accent-dark);font-weight:700}
+.progress{display:flex;gap:6px;list-style:none;margin:0 0 26px;padding:0}
+.progress li{flex:1;text-align:center;font-size:13px;font-weight:700;color:var(--bk-muted);border-top:4px solid var(--bk-border);padding-top:8px}
+.progress li.on{color:var(--bk-title);border-top-color:var(--bk-accent)}
+.types{display:grid;gap:14px}
+.type-card{display:flex;gap:16px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:2px solid var(--bk-border);border-radius:var(--bk-r);padding:18px;cursor:pointer;font:inherit;color:inherit;transition:.15s}
+.type-card:hover,.type-card:focus-visible{border-color:var(--bk-accent);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.type-card .ic{flex:none;width:52px;height:52px;border-radius:14px;background:var(--bk-icbg);display:grid;place-items:center}
+.type-card .ic svg{width:28px;height:28px;fill:none;stroke:var(--bk-icfg);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.type-card .tx{display:block}
+.type-card b{display:block;font-size:18px;color:var(--bk-title)}
+.type-card em{display:block;font-style:normal;font-weight:700;color:var(--bk-accent-dark);font-size:14px;margin:2px 0 6px}
+.type-card .d{display:block;color:var(--bk-muted);font-size:15px}
+.type-card .loc{display:block;font-size:14px;font-weight:600;margin-top:6px}
+.type-card .loc:empty{display:none}
+.chosen{background:var(--bk-soft);border-radius:12px;padding:10px 14px;margin:0 0 18px;font-weight:600;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.link{background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--bk-accent-dark);text-decoration:underline;cursor:pointer}
+.cal{background:#fff;border:2px solid var(--bk-border);border-radius:var(--bk-r);padding:14px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-head b{font-size:18px}
+.cal .nav{width:44px;height:44px;border-radius:50%;border:2px solid var(--bk-border);background:#fff;cursor:pointer;display:grid;place-items:center}
+.cal .nav svg{width:22px;height:22px;fill:none;stroke:var(--bk-title);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.cal .nav:disabled{opacity:.35;cursor:not-allowed}
+.dow,.cgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.dow span{text-align:center;font-size:12px;font-weight:700;color:var(--bk-muted);padding:4px 0}
+.day{aspect-ratio:1;min-height:42px;border-radius:12px;border:2px solid transparent;background:transparent;font:inherit;font-size:16px;color:#b5b5b5;cursor:not-allowed}
+.day.open{background:var(--bk-soft);color:var(--bk-title);font-weight:700;cursor:pointer;border-color:var(--bk-border)}
+.day.open:hover,.day.open:focus-visible{border-color:var(--bk-accent)}
+.day.sel{background:var(--bk-accent);color:#fff;border-color:var(--bk-accent)}
+.day.today:not(.sel){text-decoration:underline}
+.status{color:var(--bk-muted);font-size:15px;margin:10px 2px 0;min-height:1.2em}
+.tzlabel{color:var(--bk-muted);margin:0 0 10px;font-size:15px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.slot{padding:12px 8px;border-radius:12px;border:2px solid var(--bk-accent);background:#fff;color:var(--bk-accent-dark);font:inherit;font-weight:700;cursor:pointer;min-height:46px}
+.slot:hover,.slot:focus-visible{background:var(--bk-soft)}
+.slot.sel{background:var(--bk-accent);color:#fff}
+.nav-row{display:flex;gap:12px;justify-content:space-between;margin-top:26px}
+.b-main,.b-ghost{font:inherit;font-weight:700;font-size:16px;padding:14px 26px;border-radius:999px;cursor:pointer;min-height:48px}
+.b-main{background:var(--bk-accent);color:#fff;border:2px solid var(--bk-accent)}
+.b-main:hover:not(:disabled){background:var(--bk-accent-dark);border-color:var(--bk-accent-dark)}
+.b-main:disabled{opacity:.45;cursor:not-allowed}
+.b-ghost{background:transparent;color:var(--bk-title);border:2px solid var(--bk-border)}
+.book label{display:block;font-weight:700;margin:16px 0 6px}
+.book input[type=text],.book input[type=email],.book input[type=tel],.book textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:2px solid var(--bk-border);border-radius:12px;background:#fff;color:inherit}
+.book input:focus-visible,.book textarea:focus-visible,.book button:focus-visible{outline:3px solid var(--bk-accent);outline-offset:2px}
+.book label.consent{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin-top:20px}
+.book label.consent input{width:22px;height:22px;flex:none;margin-top:2px}
+.err{color:#b42318;font-size:14px;margin:4px 0 0;min-height:0}
+.err-block{color:#b42318;font-weight:600}
+.hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+#done{text-align:center;padding:20px 0}
+.ok-ic{width:72px;height:72px;border-radius:50%;background:var(--bk-accent);margin:0 auto 14px;display:grid;place-items:center}
+.ok-ic svg{width:38px;height:38px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.done-type{font-weight:700;margin:0}
+.done-when{font-size:22px;font-weight:800;color:var(--bk-title);margin:6px 0 14px}
+.small{color:var(--bk-muted);font-size:15px}
+@media(max-width:480px){.type-card{padding:14px}.progress li{font-size:11px}}
+
+  </style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-palm" viewBox="0 0 24 24"><path d="M12.5 21c.3-4 .3-7.500-.5-11"/><path d="M12 10c-1-3-4-4.500-8-4 3 0 5.500 1 8 4"/><path d="M12 10c1-3 4-4.500 8-4-3 0-5.500 1-8 4"/><path d="M12 10c-3 0-6 1.500-7.500 5 2-1.500 4.500-2.500 7.500-5"/><path d="M12 10c3 0 6 1.500 7.500 5-2-1.500-4.500-2.500-7.500-5"/><path d="M8 21h9"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3.500 3 14.500 0 18-3-3.500-3-14.500 0-18"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.920v3a2 2 0 0 1-2.180 2 19.790 19.790 0 0 1-8.630-3.070 19.500 19.500 0 0 1-6-6A19.790 19.790 0 0 1 2.120 4.180 2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.127.960.361 1.903.7 2.810a2 2 0 0 1-.45 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.45c.907.339 1.850.573 2.810.7A2 2 0 0 1 22 16.920z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-tent" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21 12 6l7 15"/><path d="M12 6V3"/><path d="M9.500 21 12 15l2.500 6"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 7v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7l-3-5z"/><path d="M3 7h18"/><path d="M16 11a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.650a1 1 0 0 0-.22-.624l-3.480-4.350A1 1 0 0 0 17.520 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-houses" viewBox="0 0 24 24"><path d="M2 21V11l6-5 6 5v10"/><path d="M14 21v-7l4-3.500 4 3.500v7"/><path d="M2 21h20"/><path d="M6 21v-5h4v5"/></symbol>
+  <symbol id="i-basket" viewBox="0 0 24 24"><path d="m5 11 3-8"/><path d="m19 11-3-8"/><path d="M2 11h20"/><path d="m4 11 1.500 9h13L20 11"/><path d="M10 15v2"/><path d="M14 15v2"/></symbol>
+  <symbol id="i-turntable" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="10" cy="12" r="4"/><circle cx="10" cy="12" r=".8"/><path d="m17 7 1 6"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M10 8.500v4l3.500-2z"/></symbol>
+  <symbol id="i-bubbles" viewBox="0 0 24 24"><circle cx="8" cy="15" r="5"/><circle cx="17" cy="8" r="3"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-castle" viewBox="0 0 24 24"><path d="M3 21V7h3v3h3V7h6v3h3V7h3v14"/><path d="M3 21h18"/><path d="M10 21v-5a2 2 0 0 1 4 0v5"/></symbol>
+  <symbol id="i-droplets" viewBox="0 0 24 24"><path d="M7 16.300c2.200 0 4-1.830 4-4.050 0-1.160-.57-2.260-1.710-3.190S7.290 6.750 7 5.300c-.29 1.450-1.140 2.840-2.290 3.760S3 11.100 3 12.250c0 2.220 1.800 4.050 4 4.050z"/><path d="M12.560 6.600A10.970 10.970 0 0 0 14 3.020c.5 2.500 2 4.900 4 6.500s3 3.500 3 5.500a6.980 6.980 0 0 1-11.910 4.970"/></symbol>
+  <symbol id="i-broadcast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M16.240 7.760a6 6 0 0 1 0 8.490m-8.480-.01a6 6 0 0 1 0-8.490m11.310-2.820a10 10 0 0 1 0 14.140m-14.140 0a10 10 0 0 1 0-14.140"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="15" r="4"/><path d="M12 7h.01"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="m3 9 1.500-5h15L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v9h14v-9"/><path d="M10 21v-5h4v5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.500 3.500a2.120 2.120 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1.500 2 1.500 2-1.500 2 1.500 2-1.500 2 1.500 2-1.500V2l-2 1.500L16 2l-2 1.500L12 2l-2 1.500L8 2 6 3.500z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+  <symbol id="i-candle" viewBox="0 0 24 24"><path d="M12 2c1.500 1.500 1.500 3 0 4-1.500-1-1.500-2.500 0-4z"/><path d="M12 6v3"/><rect x="8" y="9" width="8" height="13" rx="1"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M20 12v10H4V12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7"/><path d="M12 7H7.500a2.500 2.500 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.500a2.500 2.500 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="15" r="6"/><path d="m9 5 1.500-2h3L15 5l-3 3z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.900 5.800L20 10.500l-6.100 1.700L12 18l-1.900-5.800L4 10.500l6.100-1.700z"/><path d="M19 17v4M17 19h4"/></symbol>
+  <symbol id="i-cookie" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.500 9h.01M15 8h.01M9 15h.01M14.500 14.500h.01M12 11.500h.01"/></symbol>
+  <symbol id="i-cupcake" viewBox="0 0 24 24"><path d="M5 12h14l-2 9H7z"/><path d="M6 12a6 6 0 0 1 12 0"/><path d="M12 3v3"/></symbol>
+  <symbol id="i-tee" viewBox="0 0 24 24"><path d="M20.380 3.460 16 2a4 4 0 0 1-8 0L3.620 3.460a2 2 0 0 0-1.340 2.230l.58 3.470a1 1 0 0 0 .99.840H6v10c0 1.100.9 2 2 2h8a2 2 0 0 0 2-2V10h2.150a1 1 0 0 0 .99-.840l.58-3.470a2 2 0 0 0-1.340-2.230z"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.100-3.100a2 2 0 0 0-2.800 0L6 21"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.800 6.100C15.500 5 17 4.480 19 2c1 2 2 4.180 2 8 0 5.500-4.780 10-10 10z"/><path d="M2 21c0-3 1.850-5.360 5.080-6C9.500 14.520 12 13 13 12"/></symbol>
+  <symbol id="i-cactus" viewBox="0 0 24 24"><path d="M9 22V6a2.500 2.500 0 0 1 5 0v16"/><path d="M9 14H6a2 2 0 0 1-2-2v-2"/><path d="M14 11h3a2 2 0 0 0 2-2V7"/><path d="M7 22h9"/></symbol>
+</svg>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-inner">
+      <a class="logo-container" href="../index.html" aria-label="Florida Pop-Up LLC home">
+        <div class="logo-badge"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-palm"/></svg></div>
+        <div>
+          <span style="color: var(--text-main);">FLORIDA</span><span style="color: #0f766e;"> POP-UP</span><span style="color: var(--text-muted); font-size: 0.7em; font-weight: 700;"> LLC</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#services">Services</a>
+        <a href="../index.html#rentals">Rentals</a>
+        <a href="../index.html#marketplace">Virtual Mall</a>
+        <a href="../index.html#vendors">Become a Vendor</a>
+        <a href="../index.html#communities">Communities</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="./" aria-current="page">Book a Call</a>
+      </nav>
+      <a href="../index.html#request" class="nav-btn">Request a Pop-Up</a>
+    </div>
+  </header>
+
+<main class="book">
+  <div class="bk-wrap">
+    <h1 class="bk-h1">Book a call with Florida Pop-Up</h1>
+    <p class="bk-lead">Planning a movie night, DJ, or a community event? Pick a time that works and we will call you. You will get a confirmation email right away.</p>
+
+    <div id="setup" class="notice" hidden>
+      <b>Booking is being set up.</b>
+      <p>Online scheduling will be ready very soon. In the meantime, please call or text Jose at <a href="tel:+19045631694">(904) 563-1694</a> and we will find a time that works.</p>
+    </div>
+
+    <div id="app">
+      <ol id="progress" class="progress" aria-label="Booking steps">
+        <li class="on">Meeting type</li><li>Date &amp; time</li><li>Your details</li>
+      </ol>
+
+      <section id="step1" aria-labelledby="h-1">
+        <h2 id="h-1">1. Choose a meeting type</h2>
+        <div id="types" class="types"></div>
+      </section>
+
+      <section id="step2" hidden aria-labelledby="h-2">
+        <h2 id="h-2">2. Pick a date and time</h2>
+        <p class="chosen"><span id="chosen"></span> <button type="button" class="link" id="back1">Change</button></p>
+        <div class="cal">
+          <div class="cal-head">
+            <button type="button" id="prevMonth" class="nav" aria-label="Previous month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <b id="monthLabel" aria-live="polite"></b>
+            <button type="button" id="nextMonth" class="nav" aria-label="Next month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
+          <div class="dow" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+          <div id="calGrid" class="cgrid"></div>
+          <p id="calStatus" class="status" role="status"></p>
+        </div>
+        <div id="slotsWrap" hidden>
+          <h3 id="slotsTitle"></h3>
+          <p class="tzlabel">All times are shown in <b>Eastern Time</b></p>
+          <div id="slots" class="slots"></div>
+          <p id="slotStatus" class="status" role="status"></p>
+        </div>
+        <div class="nav-row">
+          <button type="button" class="b-ghost" id="back1b" onclick="document.getElementById('back1').click()">Back</button>
+          <button type="button" class="b-main" id="toForm" disabled>Continue</button>
+        </div>
+      </section>
+
+      <section id="step3" hidden aria-labelledby="h-3">
+        <h2 id="h-3">3. Your details</h2>
+        <p class="chosen"><span id="summary"></span> <button type="button" class="link" id="back2">Change</button></p>
+        <form id="bookForm" novalidate>
+          <label for="f-name">Full name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+          <p class="err" id="e-name" role="alert"></p>
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" maxlength="150" required>
+          <p class="err" id="e-email" role="alert"></p>
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required>
+          <p class="err" id="e-phone" role="alert"></p>
+          <label for="f-notes">Anything we should know? (optional)</label>
+          <textarea id="f-notes" name="notes" rows="3" maxlength="1000"></textarea>
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <label class="consent"><input id="f-consent" type="checkbox" required> <span>By booking you agree Jose (Your Insurance Pro) may contact you by phone, text, or email about this appointment</span></label>
+          <p class="err" id="e-consent" role="alert"></p>
+          <p id="formStatus" class="status err-block" role="alert"></p>
+          <div class="nav-row">
+            <button type="button" class="b-ghost" onclick="document.getElementById('back2').click()">Back</button>
+            <button type="submit" class="b-main" id="confirmBtn">Confirm booking</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="done" hidden aria-labelledby="h-d">
+        <div class="ok-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h2 id="h-d">You are booked!</h2>
+        <p class="done-type" id="doneType"></p>
+        <p class="done-when" id="doneWhen"></p>
+        <p>A confirmation email is on its way.</p>
+        <p class="small">Need to change something? Call or text Jose at <a href="tel:+19045631694">(904) 563-1694</a>.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-palm"/></svg> FLORIDA POP-UP LLC</h4>
+          <p style="margin-bottom: 16px;"><strong>Florida Pop-Up LLC</strong><br>Events, food trucks, and a local vendor marketplace for Northeast Florida communities.</p>
+          <p><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg> Serving Clay, Duval &amp; St. Johns Counties, FL<br>
+             <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> <a href="tel:+19045631694" style="color: #5eead4;">(904) 563-1694</a><br>
+             <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg> <a href="mailto:Oakleafpopup@gmail.com" style="color: #5eead4;">Oakleafpopup@gmail.com</a>
+          </p>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="./">Book a Call</a></li>
+            <li><a href="../index.html#request">Request a Pop-Up</a></li>
+            <li><a href="../index.html#marketplace">Virtual Mall</a></li>
+            <li><a href="../index.html#vendors">Become a Vendor</a></li>
+            <li><a href="../index.html#communities">Communities</a></li>
+            <li><a href="../index.html#newsletter">Newsletter</a></li>
+            <li><a href="../index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Service Areas</h5>
+          <ul>
+            <li>Oakleaf Plantation</li>
+            <li>Orange Park & Fleming Island</li>
+            <li>Middleburg & Clay County</li>
+            <li>Jacksonville & St. Johns</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Florida Pop-Up LLC. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+(function () {
+  'use strict';
+  // ---- Settings ----
+  const BOOKING_API_URL = 'PASTE_APPS_SCRIPT_URL_HERE';
+  const SITE = 'fpu';
+  const PHONE_LABEL = '(904) 563-1694';
+  const PHONE_TEL = '+19045631694';
+  const TZ = 'America/New_York';
+  const TYPES = [{"id": "call30", "name": "30 Minutes Phone Call", "minutes": 30, "description": "Planning a movie night, DJ entertainment, or an event for your CDD, HOA or community? Book time to talk through dates, ideas and pricing.", "location": "", "mode": "phone", "icon": "<svg viewBox=\"0 0 24 24\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"/></svg>"}, {"id": "call15", "name": "15 Minutes Phone Call", "minutes": 15, "description": "A quick intro call about a pop-up, vendor spot or event booking. Great for simple questions and next steps.", "location": "", "mode": "phone", "icon": "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/></svg>"}];
+
+  const $ = (id) => document.getElementById(id);
+  const apiReady = BOOKING_API_URL && BOOKING_API_URL.indexOf('PASTE_') !== 0;
+  const state = { type: null, month: null, date: null, slot: null, days: new Set(), reqId: 0 };
+
+  // ---- Eastern-time helpers ----
+  function etParts(d) {
+    const p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' })
+      .formatToParts(d).forEach((x) => { p[x.type] = x.value; });
+    return { y: +p.year, m: +p.month, d: +p.day };
+  }
+  const pad = (n) => String(n).padStart(2, '0');
+  const todayET = etParts(new Date());
+  const todayStr = todayET.y + '-' + pad(todayET.m) + '-' + pad(todayET.d);
+  const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const fmtTime = (iso) => new Date(iso).toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
+  function fmtLong(iso) {
+    return new Date(iso).toLocaleString('en-US', { timeZone: TZ, weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' Eastern Time';
+  }
+  function fmtDateStr(ds) {
+    const [y, m, d] = ds.split('-').map(Number);
+    return new Date(Date.UTC(y, m - 1, d, 12)).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
+  }
+
+  // ---- API ----
+  async function apiGet(params) {
+    const qs = Object.keys(params).map((k) => encodeURIComponent(k) + '=' + encodeURIComponent(params[k])).join('&');
+    const r = await fetch(BOOKING_API_URL + (BOOKING_API_URL.indexOf('?') > -1 ? '&' : '?') + qs);
+    if (!r.ok) throw new Error('Request failed');
+    return JSON.parse(await r.text());
+  }
+  async function apiPost(body) {
+    const r = await fetch(BOOKING_API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
+    if (!r.ok) throw new Error('Request failed');
+    return JSON.parse(await r.text());
+  }
+
+  // ---- Steps ----
+  function showStep(n) {
+    ['step1', 'step2', 'step3', 'done'].forEach((id) => { $(id).hidden = id !== (n === 'done' ? 'done' : 'step' + n); });
+    document.querySelectorAll('#progress li').forEach((li, i) => {
+      const cur = n !== 'done' && i + 1 === n;
+      li.classList.toggle('on', cur || n === 'done' || i + 1 < n);
+      if (cur) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+    });
+    const h = $(n === 'done' ? 'done' : 'step' + n).querySelector('h2');
+    if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); h.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  }
+
+  function renderTypes() {
+    const box = $('types');
+    box.innerHTML = '';
+    TYPES.forEach((t) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'type-card';
+      b.innerHTML = '<span class="ic" aria-hidden="true">' + t.icon + '</span><span class="tx"><b></b><em></em><span class="d"></span><span class="loc"></span></span>';
+      b.querySelector('b').textContent = t.name;
+      b.querySelector('em').textContent = t.minutes + ' minutes · ' + (t.mode === 'inperson' ? 'In person' : 'Phone call');
+      b.querySelector('.d').textContent = t.description;
+      b.querySelector('.loc').textContent = t.location ? 'Location: ' + t.location : '';
+      b.addEventListener('click', () => chooseType(t));
+      box.appendChild(b);
+    });
+  }
+
+  function chooseType(t) {
+    state.type = t; state.date = null; state.slot = null;
+    state.month = { y: todayET.y, m: todayET.m };
+    $('chosen').textContent = t.name;
+    $('slots').innerHTML = ''; $('slotsWrap').hidden = true; $('toForm').disabled = true;
+    showStep(2);
+    loadMonth();
+  }
+
+  async function loadMonth() {
+    const my = state.month, id = ++state.reqId;
+    state.days = new Set();
+    $('calStatus').textContent = 'Loading available days...';
+    renderCal();
+    try {
+      const data = await apiGet({ action: 'days', type: state.type.id, month: my.y + '-' + pad(my.m) });
+      if (id !== state.reqId) return;
+      state.days = new Set((data && data.days) || []);
+      $('calStatus').textContent = state.days.size ? '' : 'No open days this month. Try the next month, or call or text Jose at ' + PHONE_LABEL + '.';
+    } catch (e) {
+      if (id !== state.reqId) return;
+      $('calStatus').textContent = 'We could not load available days. Please try again, or call or text Jose at ' + PHONE_LABEL + '.';
+    }
+    renderCal();
+  }
+
+  function renderCal() {
+    const { y, m } = state.month;
+    $('monthLabel').textContent = MONTHS[m - 1] + ' ' + y;
+    const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
+    const dim = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    const grid = $('calGrid');
+    grid.innerHTML = '';
+    for (let i = 0; i < first; i++) { const s = document.createElement('span'); s.className = 'blank'; grid.appendChild(s); }
+    for (let d = 1; d <= dim; d++) {
+      const ds = y + '-' + pad(m) + '-' + pad(d);
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = d;
+      const open = state.days.has(ds) && ds >= todayStr;
+      b.disabled = !open;
+      b.className = 'day' + (open ? ' open' : '') + (ds === state.date ? ' sel' : '') + (ds === todayStr ? ' today' : '');
+      b.setAttribute('aria-label', fmtDateStr(ds) + (open ? ', available' : ', unavailable'));
+      if (ds === state.date) b.setAttribute('aria-pressed', 'true');
+      if (open) b.addEventListener('click', () => chooseDate(ds));
+      grid.appendChild(b);
+    }
+    const idx = (state.month.y - todayET.y) * 12 + (state.month.m - todayET.m);
+    $('prevMonth').disabled = idx <= 0;
+    $('nextMonth').disabled = idx >= 3;
+  }
+
+  function shiftMonth(delta) {
+    let { y, m } = state.month;
+    m += delta;
+    if (m < 1) { m = 12; y--; } else if (m > 12) { m = 1; y++; }
+    state.month = { y, m };
+    loadMonth();
+  }
+
+  async function chooseDate(ds) {
+    state.date = ds; state.slot = null; $('toForm').disabled = true;
+    renderCal();
+    const id = ++state.reqId;
+    $('slotsWrap').hidden = false;
+    $('slotsTitle').textContent = 'Available times on ' + fmtDateStr(ds);
+    $('slots').innerHTML = '';
+    $('slotStatus').textContent = 'Loading times...';
+    try {
+      const data = await apiGet({ action: 'slots', type: state.type.id, date: ds });
+      if (id !== state.reqId) return;
+      const slots = (data && data.slots) || [];
+      $('slotStatus').textContent = slots.length ? '' : 'No times left on this day. Please pick another day.';
+      slots.forEach((iso) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'slot'; b.textContent = fmtTime(iso);
+        b.addEventListener('click', () => {
+          state.slot = iso;
+          document.querySelectorAll('.slot').forEach((x) => { x.classList.remove('sel'); x.removeAttribute('aria-pressed'); });
+          b.classList.add('sel'); b.setAttribute('aria-pressed', 'true');
+          $('toForm').disabled = false;
+        });
+        $('slots').appendChild(b);
+      });
+    } catch (e) {
+      if (id !== state.reqId) return;
+      $('slotStatus').textContent = 'We could not load times. Please try again, or call or text Jose at ' + PHONE_LABEL + '.';
+    }
+  }
+
+  function setErr(id, msg) { const el = $(id); el.textContent = msg || ''; }
+  function validate() {
+    let ok = true;
+    const name = $('f-name').value.trim(), email = $('f-email').value.trim(), phone = $('f-phone').value.trim();
+    const digits = phone.replace(/\D/g, '');
+    setErr('e-name', name.length < 2 ? (ok = false, 'Please enter your name.') : '');
+    setErr('e-email', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? (ok = false, 'Please enter a valid email.') : '');
+    setErr('e-phone', digits.length < 10 || digits.length > 11 ? (ok = false, 'Please enter a 10-digit phone number.') : '');
+    setErr('e-consent', !$('f-consent').checked ? (ok = false, 'Please check the box to continue.') : '');
+    return ok;
+  }
+
+  async function submit(e) {
+    e.preventDefault();
+    const status = $('formStatus');
+    status.textContent = '';
+    if ($('website').value) { status.textContent = 'Something went wrong. Please try again.'; return; }
+    if (!state.type || !state.slot) { status.textContent = 'Please choose a time first.'; return; }
+    if (!validate()) return;
+    const btn = $('confirmBtn');
+    btn.disabled = true; btn.textContent = 'Booking...';
+    try {
+      const res = await apiPost({
+        action: 'book', type: state.type.id, start: state.slot,
+        name: $('f-name').value.trim().slice(0, 100), email: $('f-email').value.trim().slice(0, 150),
+        phone: $('f-phone').value.trim().slice(0, 30), notes: $('f-notes').value.trim().slice(0, 1000), site: SITE
+      });
+      if (res && res.ok) {
+        $('doneWhen').textContent = res.when || fmtLong(state.slot);
+        $('doneType').textContent = state.type.name;
+        showStep('done');
+      } else {
+        status.textContent = (res && res.error) || 'We could not complete the booking. Please pick another time or call or text Jose at ' + PHONE_LABEL + '.';
+        btn.disabled = false; btn.textContent = 'Confirm booking';
+      }
+    } catch (err) {
+      status.textContent = 'Connection problem. Please try again, or call or text Jose at ' + PHONE_LABEL + '.';
+      btn.disabled = false; btn.textContent = 'Confirm booking';
+    }
+  }
+
+  // ---- Init ----
+  if (!apiReady) {
+    $('app').hidden = true;
+    $('setup').hidden = false;
+    return;
+  }
+  renderTypes();
+  showStep(1);
+  $('prevMonth').addEventListener('click', () => shiftMonth(-1));
+  $('nextMonth').addEventListener('click', () => shiftMonth(1));
+  $('back1').addEventListener('click', () => showStep(1));
+  $('back2').addEventListener('click', () => showStep(2));
+  $('toForm').addEventListener('click', () => {
+    $('summary').textContent = state.type.name + ' on ' + fmtLong(state.slot);
+    showStep(3);
+  });
+  $('bookForm').addEventListener('submit', submit);
+})();
+
+  </script>
+</body>
+</html>
