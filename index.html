@@ -1143,9 +1143,10 @@
 
   <script>
     // ----- Online forms: submitted in-page (no mail app, no redirect) -----
-    // Temporary: delivers to the Gmail inbox below via FormSubmit. Swap FORM_EMAIL for the company email once the domain is set up.
+    // Temporary: delivers to the Gmail inbox below via the agency's Google Apps Script relay (replaced FormSubmit 12/7/2026). Swap FORM_EMAIL for the company email once the domain is set up.
     const FORM_EMAIL = 'Oakleafpopup@gmail.com';
-    const FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + FORM_EMAIL;
+    const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxCpUDzPkdKaIeAf5Okj4U8yKJyXrIR-lRmSxcnC2dqN7EwnZK73HIqOMecU-o4ynNe9A/exec';
+    const b64 = f => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.onerror = rej; r.readAsDataURL(f); });
 
     function collectFields(form) {
       const data = {};
@@ -1175,16 +1176,13 @@
       if (files.reduce((n, f) => n + f.file.size, 0) > 4 * 1024 * 1024) { show('Your files are over 4 MB total. Please send smaller files or email them to ' + FORM_EMAIL + '.', 'err'); return; }
       btn.disabled = true; show('Sending…', '');
       try {
-        let init;
-        if (files.length) {
-          const fd = new FormData();
-          Object.entries(payload).forEach(([k, v]) => fd.append(k, v));
-          files.forEach(f => fd.append(f.name, f.file));
-          init = { method: 'POST', headers: { 'Accept': 'application/json' }, body: fd };
-        } else init = { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) };
-        const r = await fetch(FORM_ENDPOINT, init);
+        const out = {}; Object.keys(payload).forEach(k => { if (k.charAt(0) !== '_') out[k] = payload[k]; });
+        const att = [];
+        for (const f of files) att.push({ name: f.name + ' - ' + f.file.name, type: f.file.type, data: await b64(f.file) });
+        const body = JSON.stringify({ action: 'form', site: 'flpu', subject: payload._subject, honey: '', replyTo: payload['Email'] || payload['Email address'] || '', fields: out, files: att });
+        const r = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body });
         const j = await r.json();
-        if (!r.ok || String(j.success) === 'false') throw new Error('send failed');
+        if (!r.ok || !j.ok) throw new Error('send failed');
         form.reset(); show(kind === 'Newsletter signup' ? "You're on the list. Thank you!" : "Thanks! We got your information and will be in touch soon.", 'ok');
         if (typeof checkNotice === 'function') checkNotice();
       } catch (err) {
